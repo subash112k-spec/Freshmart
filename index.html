@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Mart</title>
+    <link rel="shortcut icon" href="image/logo 2.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<style>
+  body{
+    overflow-x: hidden;
+    width: 100%;
+  }
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+         font-family: "Quicksand", sans-serif;
+    }
+    :root{
+        --primary-color:#3bb77e;
+        --txt-color:white;
+    }
+    .small-txt{
+        font-size: 13px;
+    }
+    .small-div{
+        border-bottom: 1px solid rgba(128, 128, 128, 0.225);
+        height: 35px;
+    }
+    .small-txt span{
+        color: var(--primary-color);
+    }
+    /* .slogan{
+        font-size: 10px;
+        letter-spacing: 1px;
+        font-weight: 600;
+    } */
+    .logo{
+      
+        letter-spacing: 2px;
+        font-size: 33px;
+        color: var(--primary-color);
+
+    }
+    .bad{
+        background-color: var(--primary-color);
+    }
+   .category a{
+    color: black;
+   }
+   .category li{
+    border: 1px solid rgba(0, 0, 0, 0.123);
+    border-radius: 5px;
+     
+   }
+   .cate-btn{
+    background-color: var(--primary-color);
+    color: var(--txt-color);
+   }
+   
+   .slide-txt{
+    font-size: 25px;
+   }
+   .slide-btn{
+    background-color: var(--primary-color);
+    padding: 15px;
+    border: none;
+    color: var(--txt-color);
+   }
+   .fill label{
+    font-size: 14px;
+   }
+   .fill button{
+    background-color: var(--primary-color);
+    color:var(--txt-color);
+    font-size: 14px;
+     transition: transform .18s ease, box-shadow .18s ease;
+    box-shadow: 0 6px 18px rgba(22,163,74,.14);
+   }
+   .fill button:hover{
+     transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(22,163,74,.18);
+    background-color: #FDC040;
+    color: var(--txt-color);
+   }
+   .product-by{
+    font-size: 14px;
+   }
+   .product-by span{
+    color: var(--primary-color);
+   }
+   .product-by{
+    color:rgba(128, 128, 128, 0.848) ;
+   }
+   .rating i{
+    color: gold;
+    font-size: 13px;
+   }
+   .rating{
+    font-size:14px;
+    color: rgba(128, 128, 128, 0.775);
+   }
+   .price{
+    color: var(--primary-color);
+    font-size: 18px;
+   }
+   .card-btn{
+    background-color: #c7eddca8;
+    font-size: 13px;
+    color:var(--primary-color) ;
+
+   }
+   .banner button{
+    font-size: 12px;
+    color: var(--txt-color);
+    background-color: var(--primary-color);
+
+    transition: transform .18s ease, box-shadow .18s ease, background .18s;
+    box-shadow: 0 6px 18px rgba(22,163,74,.14);
+   }
+   .banner button:hover{
+     transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(22,163,74,.18);
+    background-color: #FDC040;
+    color: var(--txt-color);
+   }
+   /* .banner button:active{
+    transform: translateY(-1px); 
+   } */
+   .banner button:focus{
+    outline: 3px solid rgba(22,163,74,.18); outline-offset: 2px;
+   }
+
+   .side-banner{
+    color: var(--primary-color);
+   }
+ 
+    .slider-demo img {
+      width:50%;
+      
+    }
+    .slider-demo div{
+      margin: 0px 10px;
+      padding: 20px 0px;
+      background-color: rgba(128, 128, 128, 0.067);
+      /* height: 150px; */
+      /* width: 50px; */
+    }
+    .top-selling h6{
+      color: var(--primary-color);
+    }
+    .fixed-banner{
+      background: rgba(32, 162, 213, 0.162) url(image/banner-9.png) no-repeat fixed right bottom;
+    }
+    .offer-card{
+      background-color: rgba(128, 128, 128, 0.067);
+    }
+    .footer-icon{
+      padding:7px 10px;
+      border-radius: 50%;
+      background-color: var(--primary-color);
+      color: var(--txt-color);
+    }
+    .copy{
+      border-top: 1px solid var(--primary-color);
+    }
+
+    @media (max-width:768px){
+
+.slider-demo{
+    display:grid;
+    /* grid-template-columns:repeat(2,1fr); */
+    gap:16px;
+}
+
+.slider-demo .col{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:18px 10px;
+}
+
+.slider-demo img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+}
+
+.slider-demo p{
+    margin-top:12px;
+    margin-bottom:0;
+    font-size:14px;
+    text-align:center;
+}
+
+.banner{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+}
+
+.banner .col{
+    display:flex;
+    justify-content:center;
+}
+
+.banner img{
+    width:100%;
+    max-width:360px;
+    height:auto;
+    margin:0 auto;
+}
+
+.banner button{
+    left:50%;
+    transform:translateX(-50%);
+}
+}
+   
+  
+  
+</style>
+<body class="">
+    <div class="small-div row justify-content-between text-secondary pt-2 px-3 d-none d-lg-block">
+        <small class="small-txt col">About Us | My Account | Wishlist | Order Tracking</small>
+        <small class="small-txt col text-end"><p>Need help? Call Us:<span class="fw-semibold"> + 1800 999</span></p></small>
+    </div>
+    <nav class="navbar navbar-expand-lg border-bottom">
+  <div class="container-fluid">
+        
+    <div>
+      <img src="image/logo 2.jpg" alt="Logo" width="50" height="50" class="d-inline-block mb-2"> 
+        <a class="logo navbar-brand fw-bold">Fresh</a>
+        <!-- <span class="slogan">MART & GROCERY</span> -->
+    </div>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+<div class="collapse navbar-collapse ms-5 row" id="navbarTogglerDemo02">
+        <ul class="navbar-nav  mb-2 mb-lg-0 fw-semibold col-12 col-lg-8">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="E-com.html">Home</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="#">Shop</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="#">Blog</a>
+        </li>
+        <li class="nav-item position-relative">
+          <div class="dropdown">
+  <a class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+   Pages
+  </a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">About Us</a></li>
+    <li><a class="dropdown-item" href="#">Contact</a></li>
+    <li><a class="dropdown-item" href="#">My Account</a></li>
+    <li><a class="dropdown-item" href="#">Login</a></li>
+    <li><a class="dropdown-item" href="#">Menu</a></li>
+    <li><a class="dropdown-item" href="#">Privacy Policy</a></li>
+  </ul>
+</div>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="contact.html">Contact</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link " href="#"><i class="bi bi-person"></i> Account</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link " href="wishlist.html"><i class="bi bi-heart"></i> Wishlist</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link" href="cart.html"><i class="bi bi-cart3"></i> Cart <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dange">0</span></a>
+        </li>
+        </ul>
+        <div class="search-div input-group mb-3 w-25 col">
+  <button class="cate-btn btn border-success border-opacity-25 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">All Category</button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Milk & Dairies</a></li>
+    <li><a class="dropdown-item" href="#">Pet Foods</a></li>
+    <li><a class="dropdown-item" href="#">Baking material</a></li>
+    <li><a class="dropdown-item" href="#">Vegetables</a></li>
+    <li><a class="dropdown-item" href="#">Noodles & Rice</a></li>
+  </ul>
+  <input type="text" class="form-control border-success border-opacity-25" aria-label="Text input with dropdown button" placeholder="Search for item...">
+</div>
+</div>
+  </div>
+</nav>
+<section class="container-fluid row mt-5 mx-auto">
+  
+
+  <div class="col-lg-10 order-lg-last col-12">
+    <div id="carouselExampleInterval" class="carousel slide " data-bs-ride="carousel">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active position-relative" data-bs-interval="10000">
+      <img src="image/slider-1.png" class="d-block w-100" alt="">
+      <div class="slide-cont position-absolute bottom-50 start-0 ms-5 w-50 d-none d-lg-block"><h1 class="display-3 fw-semibold">Fresh Vegetables Big Discount</h1>
+        <p class="slide-txt fw-semibold text-secondary">Save up to 50% off on your first order</p>
+      </div>
+      <div class="position-absolute top-50 start-0 ms-5 mt-5 d-none d-lg-block">
+        <form action="">
+          <input type="email" placeholder="Your email address" class="rounded-5 p-3 border border-0 rounded-end">
+          <button class="slide-btn rounded-5 rounded-start" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="carousel-item position-relative" data-bs-interval="2000">
+      <img src="image/groceries-hero (3).jpg" class="d-block w-100" alt="...">
+      <div class="slide-cont position-absolute bottom-50 start-0 ms-5 w-50 d-none d-lg-block"><h1 class="display-3 fw-semibold">Don't miss amazing grocery deals</h1>
+        <p class="slide-txt fw-semibold text-secondary">Save up to 50% off on your first order</p>
+      </div>
+      <div class="position-absolute top-50 start-0 ms-5 mt-5 d-none d-lg-block">
+        <form action="">
+          <input type="email" placeholder="Your email address" class="rounded-5 p-3 border border-0 rounded-end">
+          <button class="slide-btn rounded-5 rounded-start" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="my-5">
+  <h2 class="fw-semibold">Popular Products</h2>
+  <div class="mt-5  row justify-content-around g-4">
+    <!-- product 1 -->
+    <div class="card col-12 col-xl-2 position-relative">
+      <div class="position-absolute top-0 end-0"><button class="wishlist btn" 
+         data-name="Seeds of Change Organic Quinoe"
+      data-price="28.00"
+      data-img="image/images.jpeg"><i class="bi bi-heart"></i></button></div>
+  <img src="image/images.jpeg" alt="" class="card-img-top">
+  <div class="card-body">
+    <span><small class="text-secondary">Snack</small></span>
+    <p class="fw-semibold product-name">Seeds of Change Organic Quinoe</p>
+  <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+  <br><span class="product-by">By <span>FreshFood</span></span><br>
+    <b class="price">$28.00</b>
+
+    <!-- ADD BUTTON WITH PRODUCT DETAILS -->
+    <button class="card-btn btn ms-3 fw-bold add-to-cart"
+      data-name="Seeds of Change Organic Quinoe"
+      data-price="28.00"
+      data-img="image/images.jpeg">
+      <i class="bi bi-cart3"></i> Add
+    </button>
+  </div>
+</div>
+    <!-- product 2 -->
+    <div class="card col-12 col-xl-2 position-relative">
+      <div class="position-absolute top-0 end-0"><button class="wishlist btn" 
+         data-name="All Natural Italian-Style Chicken Meatballs"
+      data-price="49.00"
+      data-img="image/product 2.avif"><i class="bi bi-heart"></i></button></div>
+      <img src="image/product 2.avif" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">All Natural Italian-Style Chicken Meatballs</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$49.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart"
+      data-name="All Natural Italian-Style Chicken Meatballs" data-price="$49.00" data-img="image/product 2.avif"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div>
+<!-- product 3 -->
+<div class="card col-12 col-xl-2 position-relative">
+  <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Angie's Boomchickapop Sweet & Salty" data-price="$60.00" data-img="image/product 3.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 3.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Angie's Boomchickapop Sweet & Salty</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$60.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart" 
+      data-name="Angie's Boomchickapop Sweet & Salty" data-price="$60.00" data-img="image/product 3.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div>
+<!-- product 4 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Foster Farms Takeout Crispy Classic" data-price="$35.00" data-img="image/product 4.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 4.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Foster Farms Takeout Crispy Classic</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$35.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart"
+      data-name="Foster Farms Takeout Crispy Classic" data-price="$35.00" data-img="image/product 4.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div>
+<!-- product 5 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Blue Diamond Almonds Lightly" data-price="$28.00" data-img="image/product 5.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 5.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Blue Diamond Almonds Lightly</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$28.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart"
+      data-name="Blue Diamond Almonds Lightly" data-price="$28.00" data-img="image/product 5.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div>
+<!-- product 6 -->
+<div class="card col-12 col-xl-2 me-1 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Chobani Complete Vanilla Greek" data-price="$28.00" data-img="image/product 6.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 6.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Chobani Complete Vanilla Greek</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$28.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart" 
+      data-name="Chobani Complete Vanilla Greek" data-price="$28.00" data-img="image/product 6.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div><!-- product 7 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Canada Dry Ginger Ale - 2 L Bottle" data-price="$30.00" data-img="image/product 7.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 7.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Canada Dry Ginger Ale - 2 L Bottle</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$30.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart" 
+      data-name="Canada Dry Ginger Ale - 2 L Bottle" data-price="$30.00" data-img="image/product 7.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div><!-- product 8 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Encore Seafoods Stuffed Alaskan" data-price="$58.00" data-img="image/product 8.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 8.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Encore Seafoods Stuffed Alaskan</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$58.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart" 
+      data-name="Encore Seafoods Stuffed Alaskan" data-price="$58.00" data-img="image/product 8.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div><!-- product 9 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Gorton's Beer Battered Fish Fillets"
+      data-price="69.00"
+      data-img="image/product 9.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+  <img src="image/product 9.jpeg" alt="" class="card-img-top">
+  <div class="card-body">
+    <span><small class="text-secondary">Snack</small></span>
+    <p class="fw-semibold product-name">Gorton's Beer Battered Fish Fillets</p>
+  <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+  <br><span class="product-by">By <span>FreshFood</span></span><br>
+    <b class="price">$69.00</b>
+
+    
+    <button class="card-btn btn ms-3 fw-bold add-to-cart"
+      data-name="Gorton's Beer Battered Fish Fillets"
+      data-price="69.00"
+      data-img="image/product 9.jpeg">
+      <i class="bi bi-cart3"></i> Add
+    </button>
+  </div>
+</div>
+<!-- product 10 -->
+<div class="card col-12 col-xl-2 position-relative">
+   <div class="position-absolute top-0 end-0">
+    <button class="wishlist btn" data-name="Haagen-Dazs Caramel Cone Ice Cream" data-price="$28.00" data-img="image/product 10.jpeg"><i class="bi bi-heart"></i></button>
+</div>
+      <img src="image/product 10.jpeg" alt="" class="card-img-top">
+      <div class="card-body">
+      <span><small class="text-secondary">Snack</small></span>
+      <p class="fw-semibold">Haagen-Dazs Caramel Cone Ice Cream</p>
+      <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+      <br><span class="product-by">By <span>FreshFood</span></span><br>
+      <b class="price">$28.00</b>
+      <button class="card-btn btn ms-3 fw-bold add-to-cart" 
+      data-name="Haagen-Dazs Caramel Cone Ice Cream" data-price="$28.00" data-img="image/product 10.jpeg"><i class="bi bi-cart3"></i> Add</button>
+</div>
+</div>
+</div>
+</div>
+
+ <div class="banner row justify-content-between g-4 mb-5">
+  <div class="col position-relative">
+    <img src="image/banner-3.png" alt="" width="375" class="rounded-4 ms-2">
+    <div class="position-absolute end-50 bottom-50 w-50 ps-5 fs-5 fw-semibold d-none d-xl-block">
+      The best Organic Products Online
+    </div>
+    <div class="position-absolute end-50 top-50 mt-5 me-5"><button class="btn">Shop Now</button></div>
+   </div>
+  <div class="col position-relative">
+    <img src="image/banner-2.png" alt="" width="375" class="rounded-4 ms-2">
+    <div class="position-absolute end-50 bottom-50 w-50 ps-5 fs-5 fw-semibold d-none d-xl-block">
+      Make your Breakfast Healthy & Easy
+    </div>
+    <div class="position-absolute end-50 top-50 mt-5 me-5"><button class="btn">Shop Now</button></div>
+ </div>
+  <div class="col position-relative">
+    <img src="image/banner-1.png" alt="" width="375" class="rounded-4 ms-2">
+    <div class="position-absolute end-50 bottom-50 w-50 ps-5 fs-5 fw-semibold d-none d-xl-block">
+      Everyday Fresh & Clean with Our Products 
+    </div>
+    <div class="position-absolute end-50 top-50 mt-5 me-5"><button class="btn">Shop Now</button></div>
+  </div>
+</div>
+  </div>
+
+
+  <div class="col-xl col-12">
+    <div class="card shadow p-3 mb-5 rounded-4">
+      <h4 class="mb-4">Category</h4>
+      <ul class="category list-unstyled">
+        <li class="my-2 px-2"><a href="" class="text-decoration-none"><img src="image/milk & dairies (2).png" alt="" width="50">Milk & Dairies</a></li>
+        <li class="my-2 px-2"><a href="" class="text-decoration-none"><img src="image/istockphoto-1325597294-612x612.jpg" alt="" width="50" class="opacity-75"> Pet Food</a></li>
+        <li class="my-2 px-2"><a href="" class="text-decoration-none"><img src="image/baked food.jpg" alt="" width="50" class="opacity-75"> Baked Foods</a></li>
+        <li class="my-2 px-2"><a href="" class="text-decoration-none"><img src="image/9ea71f5e53d443fbff3eb2e5aba81b69.jpg" alt="" width="50" class="opacity-75"> Fresh Fruit</a></li>
+        <li class="my-2 px-2"><a href="" class="text-decoration-none"><img src="image/vegetables.webp" alt="" width="50" class="opacity-75"> Vegetables</a></li>
+      </ul>
+    </div>
+    <div class="card shadow p-3 rounded-4 mb-5">
+      <h4 class="mb-4">Fill by price</h4>
+      <form action="" class="fill">
+        <input type="range" min="50" max="1000">
+        <div class="my-3">
+        <h6 class="fw-semibold">Color</h6>
+        <div>
+        <input type="checkbox">
+        <label for="">Red (50)</label>
+        </div>
+        <div>
+        <input type="checkbox">
+        <label for="">Green (78)</label>
+      </div>
+      <div>
+        <input type="checkbox">
+        <label for="">Blue (52)</label>
+        </div>
+        </div>
+        <div class="">
+          <h6 class="fw-semibold">Item Condition</h6>
+          <div>
+            <input type="checkbox">
+            <label for="">New (1250)</label>
+          </div>
+          <div>
+            <input type="checkbox">
+            <label for="">Refurbished (27)</label>
+          </div>
+          <div>
+            <input type="checkbox">
+            <label for="">Used (47)</label>
+          </div>
+          <button class="btn my-3 px-3 me-4">Fillter</button>
+          <img src="image/cabb.jpg" alt="" width="90">
+        </div>
+      </form>
+    </div>
+    <div class="card shadow p-3 rounded-4 mb-5">
+      <h4 class="mb-4">New Products</h4>
+      <div class="new row my-3">
+        <div class="col">
+        <img src="image/new pro 1.jpg" alt="" width="80" class="">
+        </div>
+        <div class="col">
+        <span>Juice</span>
+        <span>$99.50</span><br>
+        <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+        </div>
+      </div>
+      <div class="new row my-3">
+        <div class="col">
+        <img src="image/new pro 2.jpg" alt="" width="80">
+        </div>
+        <div class="col">
+          <span>Fruits</span>
+          <span>$89.50</span><br>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+        </div>
+      </div>
+      <div class="row my-3">
+        <div class="col">
+        <img src="image/new pro 3.jpg" alt="" width="80">
+        </div>
+        <div class="col">
+          <span>Nuts</span>
+          <span>$109.50</span><br>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+        </div>
+      </div>
+      <div class="row my-3">
+        <div class="col">
+        <img src="image/new pro 5.jpg" alt="" width="80">
+        </div>
+        <div class="col">
+          <span>Seeds</span>
+          <span>$109.50</span><br>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+        </div>
+      </div>
+
+    </div>
+    <div class="position-relative mb-5">
+      <img src="image/banner-11.png" alt="" width="226" class="rounded-4">
+      <div class="position-absolute bottom-50 start-0 me-5 ms-4 pe-4 fw-semibold">Save 17% on <span class="side-banner">Oganic</span> Juice</div>
+    </div>
+
+  </div>
+</section>
+<section class="container-fluid mb-5">
+  <h2 class="fw-semibold mb-5">Shop by Categories <span class="fs-6">All Categories <i class="bi bi-chevron-right"></i></span></h2>
+  <div class="slider-demo row text-center">
+    <div class="col rounded-4"><img src="image/milk.png" alt="" class="">
+      <p class="mx-5 mt-4 fw-semibold">Milk & Dairies</p>
+    </div>
+    <div class="col rounded-4"><img src="image/pet-food.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Pet Food & Toy</p>
+    </div>
+    <div class="col rounded-4"><img src="image/coat.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Cloting & Beauty</p>
+    </div>
+    <div class="col rounded-4"><img src="image/fast-food.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Fast Food</p>
+    </div>
+    <div class="col rounded-4"><img src="image/whisk.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Baking materials</p>
+    </div>
+    <div class="col rounded-4"><img src="image/fruits-and-vegetables.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Vegetables</p>
+    </div>
+    <div class="col rounded-4"><img src="image/food.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Ice Cream</p>
+    </div>
+    <div class="col rounded-4"><img src="image/paper-bag.png" alt="">
+      <p class="mx-5 mt-4 fw-semibold">Packed FastFood</p>
+    </div>
+
+  </div>
+
+</section>
+<section class="container-fluid">
+  <div class="top-selling row">
+    <div class="col-12 col-xl">
+      <h4 class="fw-semibold">Top Selling</h4>
+      <div class="row mt-5 my-4">
+        <img src="image/top selling.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Nestle Original Coffee-Mate Coffee Creamer</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/top selling 2.jpg" alt="" class="col-4 rounded-4">
+         <div class="col">
+          <p class="fw-semibold">Nestle Original Coffee-Mate Coffee Creamer</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/top selling 3.jpg" alt="" class="col-4 rounded-4">
+         <div class="col">
+          <p class="fw-semibold">Nestle Original Coffee-Mate Coffee Creamer</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-xl">
+      <h4 class="fw-semibold">Trending Products</h4>
+      <div class="row mt-5 my-4">
+        <img src="image/trending 1.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Organic Cage-Free Grade A Large Brown Eggs</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/trending 2.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Seeds of Change Organic Quinoa, Brown, & Red Rice</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/trending 3.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Naturally Flavored Cinnamon Vanilla Light Roast Coffee</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-xl">
+      <h4 class="fw-semibold">Recently added</h4>
+      <div class="row mt-5 my-4">
+        <img src="image/recently 1.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Pepperidge Farm Farmhouse Hearty White Bread</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/recently 2.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Organic Frozen Triple Berry Blend</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/recently 3.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Oroweat Country Buttermilk Bread</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <h4 class="fw-semibold">Top Rated</h4>
+      <div class="row mt-5 my-4">
+        <img src="image/top rated 1.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Foster Farms Takeout Crispy Classic Buffalo Wings</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/top rated 2.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">Angie's Boomchickapop Sweet & Salty Kettle Corn</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+      <div class="row my-4">
+        <img src="image/top rated 3.jpg" alt="" class="col-4 rounded-4">
+        <div class="col">
+          <p class="fw-semibold">All Natural Italian-Style Chicken Meatballs</p>
+          <span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> (4.0)</span>
+          <h6 class="fw-bold">$45.99</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container-fluid my-5">
+  <div class="fixed-banner rounded-5">
+  <div class="p-5 w-50 d-none d-lg-block">
+    <h1 class="px-5 fw-bold mb-4">Stay home & get your daily needs from our shop</h1>
+    <p class="px-5 fs-5">Start You'r Daily Shopping with Fresh Mart</p>
+    <form action="" class="px-5 my-5">
+      <input type="email" placeholder="Your email address" class="rounded-5 p-3 border border-0 rounded-end">
+      <button class="slide-btn rounded-5 rounded-start" type="submit">Subscribe</button>
+    </form>
+  </div>
+  </div>
+</section>
+<section class="container-fluid my-5">
+  <div class="row">
+    <div class="offer-card col-12 col-xl rounded-4 mx-2">
+      <div class="row py-2">
+        <img src="image/sale.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Best Offers</h5>
+          <p>Order $50 or more</p>
+        </div>
+       </div>
+      </div>
+    <div class="offer-card rounded-4 col-12 col-xl mx-2">
+      <div class="row py-2">
+        <img src="image/free.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Free Delivery</h5>
+          <p>24/7 amazing services</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-xl mx-2">
+      <div class="row py-2">
+        <img src="image/hand.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Great daily deal</h5>
+          <p>When you sing up</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-xl mx-2">
+      <div class="row py-2">
+        <img src="image/1576568.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Wide assortment</h5>
+          <p>Mega Discounts</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-xl mx-2">
+      <div class="row py-2">
+        <img src="image/return.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Easy returns</h5>
+          <p>Within 10 days</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+<footer class="container-fluid">
+  <div class="row">
+    <div class="col-12 col-xl">
+      <img src="image/logo 2.jpg" alt="Logo" width="50" height="50" class="d-inline-block mb-2"> 
+        <a class="logo navbar-brand fw-bold">Fresh</a>
+        <ul class="list-unstyled lh-lg">
+          <li><img src="image/location.gif" alt="" width="30"> 123, North Street, Londan</li>
+          <li><img src="image/call.gif" alt="" width="30"> +2 392 3929 210</li>
+          <li><img src="image/mail.gif" alt="" width="30"> freshmart@gmail.com</li>
+          <li><img src="image/time.gif" alt="" width="30"> 10:00 - 20:00, Mon - Sat</li>
+        </ul>
+
+    </div>
+    <div class="col-12 col-xl">
+      <h5 class="fw-bold">Company</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>About Us</li>
+        <li>Delivery Information</li>
+        <li>Privacy Policy</li>
+        <li>Terms & Condition</li>
+        <li>Contact Us</li>
+      </ul>
+    </div>
+    <div class="col-12 col-xl">
+      <h5 class="fw-bold">Account</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Sign In</li>
+        <li>View Cart</li>
+        <li>My Wishlist</li>
+        <li>Track My Order</li>
+        <li>Help Ticket</li>
+      </ul>
+    </div>
+    <div class="col-12 col-xl">
+      <h5 class="fw-bold">Corporate</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Become a Vendor</li>
+        <li>Affiliate Program</li>
+        <li>Farm Business</li>
+        <li>Farm Careers</li>
+        <li>Our Suppliers</li>
+      </ul>
+    </div>
+    <div class="col-12 col-xl">
+      <h5 class="fw-bold">Popular</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Milk & Flavoured Milk</li>
+        <li>Butter and Margarine</li>
+        <li>Eggs Substitutes</li>
+        <li>Marmalades</li>
+        <li>Sour Cream and Dips</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row my-3 justify-content-between">
+    <div class="col-12 col-xl">
+      <h6 class="mb-3 fw-semibold">Follow Us</h6>
+      <span class="footer-icon mx-1"><i class="bi bi-facebook"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-twitter"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-instagram"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-youtube"></i></span>
+      <p class="mt-2">Up to 15% discount on your first subscribe</p>
+    </div>
+    <div class="col-12 col-xl text-end">
+      <h6 class="mb-3">Secured Payment Gateways</h6>
+      <img src="image/payment (4).jpg" alt="" width="200">
+    </div>
+ </div>
+ <div class="copy text-center pt-2">
+  <p class="fw-semibold">&copy; 2025, Fresh - All Rights Reserved</p>
+ </div>
+
+</footer>
+
+
+<script>
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+    btn.addEventListener("click", function() {
+
+        let product = {
+            name: this.dataset.name,
+            price: parseFloat(this.dataset.price),
+            img: this.dataset.img,
+            qty: 1
+        };
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        cart.push(product); // add product
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        // window.location.href = "cart.html"; // go to cart
+    });
+});
+document.querySelectorAll(".wishlist").forEach(btn => {
+  btn.addEventListener("click",function(){
+    let wishProduct = {
+      img : this.dataset.img,
+      name : this.dataset.name,
+      price : parseFloat(this.dataset.price),
+      qty : 1
+
+    };
+    let wish = JSON.parse(localStorage.getItem("wish")) || [];
+    wish.push(wishProduct);
+    localStorage.setItem("wish",JSON.stringify(wish));
+  })
+})
+</script>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+ 
+
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

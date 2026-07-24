@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<style>
+     *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+         font-family: "Quicksand", sans-serif;
+    }
+    :root{
+        --primary-color:#3bb77e;
+    }
+    .small-txt{
+        font-size: 13px;
+    }
+    .small-div{
+        border-bottom: 1px solid rgba(128, 128, 128, 0.225);
+        height: 35px;
+    }
+    .small-txt span{
+        color: var(--primary-color);
+    }
+    .slogan{
+        font-size: 10px;
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
+    .logo{
+        letter-spacing: 2px;
+        font-size: 33px;
+        color: var(--primary-color);
+    }
+    .slide-btn{
+    background-color: var(--primary-color);
+    padding: 15px;
+    border: none;
+    color: white;
+   }
+   .cate-btn{
+    background-color: var(--primary-color);
+    color: white;
+   }
+    .fixed-banner{
+      background: rgba(32, 162, 213, 0.162) url(image/cart-banner.png) no-repeat fixed right bottom;
+    }
+    .offer-card{
+      background-color: rgba(128, 128, 128, 0.067);
+    }
+    #total{
+        color: var(--primary-color);
+    }
+    .cart{
+        background-color: rgba(128, 128, 128, 0.073);
+    }
+     .footer-icon{
+      padding:7px 10px;
+      border-radius: 50%;
+      background-color: var(--primary-color);
+      color: white;
+    }
+    .copy{
+      border-top: 1px solid var(--primary-color);
+    }
+</style>
+
+<body class="">
+     <div class="small-div row justify-content-between text-secondary pt-2 px-3 d-none d-lg-block">
+        <small class="small-txt col">About Us | My Account | Wishlist | Order Tracking</small>
+        <small class="small-txt col text-end "><p>Need help? Call Us:<span class="fw-semibold"> + 1800 999</span></p></small>
+    </div>
+    <nav class="navbar navbar-expand-lg border-bottom">
+  <div class="container-fluid">
+        
+    <div>
+      <img src="image/logo 2.jpg" alt="Logo" width="50" height="50" class="d-inline-block mb-2"> 
+        <a class="logo navbar-brand fw-bold">Fresh</a>
+        <!-- <span class="slogan">MART & GROCERY</span> -->
+    </div>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+<div class="collapse navbar-collapse ms-5 row" id="navbarTogglerDemo02">
+        <ul class="navbar-nav  mb-2 mb-lg-0 fw-semibold col-8">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="E-com.html">Home</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="#">Shop</a>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="#">Blog</a>
+        </li>
+        <li class="nav-item position-relative">
+          <div class="dropdown">
+  <a class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+   Pages
+  </a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">About Us</a></li>
+    <li><a class="dropdown-item" href="#">Contact</a></li>
+    <li><a class="dropdown-item" href="#">My Account</a></li>
+    <li><a class="dropdown-item" href="#">Login</a></li>
+    <li><a class="dropdown-item" href="#">Menu</a></li>
+    <li><a class="dropdown-item" href="#">Privacy Policy</a></li>
+  </ul>
+</div>
+        </li>
+        <li class="nav-item position-relative">
+          <a class="nav-link " href="contact.html">Contact</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link " href="#"><i class="bi bi-person"></i> Account</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link " href="wishlist.html"><i class="bi bi-heart"></i> Wishlist</a>
+        </li>
+         <li class="nav-item position-relative">
+          <a class="nav-link" href="cart.html"><i class="bi bi-cart3"></i> Cart <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dange">0</span></a>
+        </li>
+        </ul>
+        <div class="search-div input-group mb-3 w-25 col">
+  <button class="cate-btn btn border-success border-opacity-25 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">All Category</button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Milk & Dairies</a></li>
+    <li><a class="dropdown-item" href="#">Pet Foods</a></li>
+    <li><a class="dropdown-item" href="#">Baking material</a></li>
+    <li><a class="dropdown-item" href="#">Vegetables</a></li>
+    <li><a class="dropdown-item" href="#">Noodles & Rice</a></li>
+  </ul>
+  <input type="text" class="form-control border-success border-opacity-25" aria-label="Text input with dropdown button" placeholder="Search for item...">
+</div>
+</div>
+  </div>
+</nav>
+<section class="container-fluid my-5">
+<h3 class="">Your Cart</h3>
+<div class="row">
+<div id="cartItems" class="col-12 col-lg card mx-2 py-2"></div>
+<div class="col-12 col-lg-4 mx-2">
+    <div class="card">
+    <div class="border m-2">
+    <div class="row my-2 border-bottom mx-2"><h5 class="col">Shipping </h5><span class=" col fs-5">Free</span></div>
+    <div class="row my-2 border-bottom mx-2"><h5 class="col">Estimate for </h5><span class=" col fs-5">United Kingdom</span></div>
+    <div class="row my-3 mx-2"><h5 class="col">Total: </h5><span id="total" class="col fs-5 fw-semibold">0.00</span></div>
+    </div>
+    <div class="text-center my-2"><button class="slide-btn btn">Proceed To Checkout</button></div>
+    </div>
+
+</div>
+</div>
+</section>
+<section class="container-fluid my-5 d-none d-lg-block">
+  <div class="fixed-banner rounded-5">
+  <div class="p-5 w-50">
+    <h1 class="px-5 fw-bold mb-4">Stay home & get your daily needs from our shop</h1>
+    <p class="px-5 fs-5">Start You'r Daily Shopping with Fresh Mart</p>
+    <form action="" class="px-5 my-5">
+      <input type="email" placeholder="Your email address" class="rounded-5 p-3 border border-0 rounded-end">
+      <button class="slide-btn rounded-5 rounded-start" type="submit">Subscribe</button>
+    </form>
+  </div>
+  </div>
+</section>
+<section class="container-fluid my-5">
+  <div class="row">
+    <div class="offer-card col-12 col-lg rounded-4 mx-2">
+      <div class="row py-2">
+        <img src="image/sale.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Best Offers</h5>
+          <p>Order $50 or more</p>
+        </div>
+       </div>
+      </div>
+    <div class="offer-card rounded-4 col-12 col-lg mx-2">
+      <div class="row py-2">
+        <img src="image/free.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Free Delivery</h5>
+          <p>24/7 amazing services</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-lg mx-2">
+      <div class="row py-2">
+        <img src="image/hand.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Great daily deal</h5>
+          <p>When you sing up</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-lg mx-2">
+      <div class="row py-2">
+        <img src="image/1576568.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Wide assortment</h5>
+          <p>Mega Discounts</p>
+        </div>
+      </div>
+    </div>
+    <div class="offer-card rounded-4 col-12 col-lg mx-2">
+      <div class="row py-2">
+        <img src="image/return.png" alt="" class="col-4">
+        <div class="col mt-3">
+          <h5>Easy returns</h5>
+          <p>Within 10 days</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="container-fluid mt-5">
+  <div class="row">
+    <div class="col-12 col-lg">
+      <img src="image/logo 2.jpg" alt="Logo" width="50" height="50" class="d-inline-block mb-2"> 
+        <a class="logo navbar-brand fw-bold">Fresh</a>
+        <ul class="list-unstyled lh-lg">
+          <li><img src="image/location.gif" alt="" width="30"> 123, North Street, Londan</li>
+          <li><img src="image/call.gif" alt="" width="30"> +2 392 3929 210</li>
+          <li><img src="image/mail.gif" alt="" width="30"> freshmart@gmail.com</li>
+          <li><img src="image/time.gif" alt="" width="30"> 10:00 - 20:00, Mon - Sat</li>
+        </ul>
+
+    </div>
+    <div class="col-12 col-lg">
+      <h5 class="fw-bold">Company</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>About Us</li>
+        <li>Delivery Information</li>
+        <li>Privacy Policy</li>
+        <li>Terms & Condition</li>
+        <li>Contact Us</li>
+      </ul>
+    </div>
+    <div class="col-12 col-lg">
+      <h5 class="fw-bold">Account</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Sign In</li>
+        <li>View Cart</li>
+        <li>My Wishlist</li>
+        <li>Track My Order</li>
+        <li>Help Ticket</li>
+      </ul>
+    </div>
+    <div class="col-12 col-lg">
+      <h5 class="fw-bold">Corporate</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Become a Vendor</li>
+        <li>Affiliate Program</li>
+        <li>Farm Business</li>
+        <li>Farm Careers</li>
+        <li>Our Suppliers</li>
+      </ul>
+    </div>
+    <div class="col-12 col-lg">
+      <h5 class="fw-bold">Popular</h5>
+      <ul class="list-unstyled lh-lg">
+        <li>Milk & Flavoured Milk</li>
+        <li>Butter and Margarine</li>
+        <li>Eggs Substitutes</li>
+        <li>Marmalades</li>
+        <li>Sour Cream and Dips</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row my-3 justify-content-between">
+    <div class="col-12 col-lg">
+      <h6 class="mb-3 fw-semibold">Follow Us</h6>
+      <span class="footer-icon mx-1"><i class="bi bi-facebook"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-twitter"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-instagram"></i></span>
+      <span class="footer-icon mx-1"><i class="bi bi-youtube"></i></span>
+      <p class="mt-2">Up to 15% discount on your first subscribe</p>
+    </div>
+    <div class="col text-end">
+      <h6 class="mb-3">Secured Payment Gateways</h6>
+      <img src="image/payment (4).jpg" alt="" width="200">
+    </div>
+ </div>
+ <div class="copy text-center pt-2">
+  <p class="fw-semibold">&copy; 2025, Fresh - All Rights Reserved</p>
+ </div>
+
+</footer>
+
+
+<script>
+function loadCart() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartItems = document.getElementById("cartItems");
+    let total = 0;
+
+    if (cart.length === 0) {
+        cartItems.innerHTML = "<h4>Your cart is empty.</h4>";
+        return;
+    }
+
+    cartItems.innerHTML = "";
+
+    cart.forEach((item, index) => {
+        total += item.price * item.qty;
+
+        cartItems.innerHTML += `
+        <div class="cart my-2 p-3 rounded-4">
+            <div class="row p-2 ">
+                <img src="${item.img}" class="col-lg-2">
+                <div class="col-lg">
+                    <h5>${item.name}</h5>
+                    <p>Price: $${item.price}</p>
+                    <p>Qty: ${item.qty}</p>
+                    </div>
+                    <div class="col-lg-2">
+                    <p><b>Subtotal: $${(item.price * item.qty)}</b></p>
+                    </div>
+                    <div class="col-lg-1">
+
+                    <button class="btn" onclick="removeItem(${index})">
+                    <i class="bi bi-trash"></i>
+                    </button>
+                    </div>
+                
+            </div>
+        </div>
+        `;
+    });
+
+    document.getElementById("total").textContent = "$"+total;
+}
+
+function removeItem(index) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.splice(index, 1); // remove selected item
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    loadCart(); // reload UI
+}
+
+loadCart();
+</script>
+
+</body>
+</html>
